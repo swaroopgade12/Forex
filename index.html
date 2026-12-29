@@ -1,86 +1,28 @@
+<!DOCTYPE html>
 <html>
-    <head>z
-        <title>flux</title>
-        <link rel="stylesheet" href="style.css">
-        
-    </head>
-    <body>
-        <div id="middle-box-big">
-            <div id="heading">
-                <p>Convert money.Simply</p>
-            </div>
-            <div id="visiblebox">
-                <div id="inputsec">
-                    <p id="amount">Amount</p>
-                    <input type="number" id="num" placeholder="Enter number">
-                    <label id="display"></label>
-                    <h1 id="input"></h1>
 
-                    <div id="dropdown-input">
-                    
-                        <select id="country" name="country">
-                            <option value="">Select a country</option>
-                            <option value="INR">India — Indian Rupee (INR)</option>
-                            <option value="USD">United States — US Dollar (USD)</option>
-                            <option value="GBP">United Kingdom — Pound Sterling (GBP)</option>
-                            <option value="EUR">Germany — Euro (EUR)</option>
-                            <option value="EUR">France — Euro (EUR)</option>
-                            <option value="EUR">Italy — Euro (EUR)</option>
-                            <option value="EUR">Spain — Euro (EUR)</option>
-                            <option value="JPY">Japan — Japanese Yen (JPY)</option>
-                            <option value="CNY">China — Chinese Yuan (CNY)</option>
-                            <option value="CAD">Canada — Canadian Dollar (CAD)</option>
-                            <option value="AUD">Australia — Australian Dollar (AUD)</option>
-                            <option value="CHF">Switzerland — Swiss Franc (CHF)</option>
-                            <option value="RUB">Russia — Russian Ruble (RUB)</option>
-                            <option value="BRL">Brazil — Brazilian Real (BRL)</option>
-                            <option value="ZAR">South Africa — South African Rand (ZAR)</option>
-                            <option value="AED">United Arab Emirates — UAE Dirham (AED)</option>
-                            <option value="SAR">Saudi Arabia — Saudi Riyal (SAR)</option>
-                            <option value="SGD">Singapore — Singapore Dollar (SGD)</option>
-                            <option value="NZD">New Zealand — New Zealand Dollar (NZD)</option>
-                            <option value="KRW">South Korea — South Korean Won (KRW)</option>
-                            <option value="PKR">Pakistan — Pakistani Rupee (PKR)</option>
-                            <option value="BDT">Bangladesh — Bangladeshi Taka (BDT)</option>
-                            <option value="LKR">Sri Lanka — Sri Lankan Rupee (LKR)</option>
-                            <option value="NPR">Nepal — Nepalese Rupee (NPR)</option>
-                            <option value="THB">Thailand — Thai Baht (THB)</option>
-                            <option value="MYR">Malaysia — Malaysian Ringgit (MYR)</option>
-                            <option value="IDR">Indonesia — Indonesian Rupiah (IDR)</option>
-                            <option value="PHP">Philippines — Philippine Peso (PHP)</option>
-                            <option value="TRY">Turkey — Turkish Lira (TRY)</option>
-                            <option value="MXN">Mexico — Mexican Peso (MXN)</option>
-                            <option value="EGP">Egypt — Egyptian Pound (EGP)</option>
-                            <option value="NGN">Nigeria — Nigerian Naira (NGN)</option>
-                            <option value="KES">Kenya — Kenyan Shilling (KES)</option>
-                            <option value="QAR">Qatar — Qatari Riyal (QAR)</option>
-                            <option value="KWD">Kuwait — Kuwaiti Dinar (KWD)</option>
-                            <option value="OMR">Oman — Omani Rial (OMR)</option>
-                            <option value="BHD">Bahrain — Bahraini Dinar (BHD)</option>
-                            <option value="SEK">Sweden — Swedish Krona (SEK)</option>
-                            <option value="NOK">Norway — Norwegian Krone (NOK)</option>
-                            <option value="DKK">Denmark — Danish Krone (DKK)</option>
-                            <option value="PLN">Poland — Polish Zloty (PLN)</option>
-                            <option value="UAH">Ukraine — Ukrainian Hryvnia (UAH)</option>
-                            <option value="ARS">Argentina — Argentine Peso (ARS)</option>
-                            <option value="CLP">Chile — Chilean Peso (CLP)</option>
-                            <option value="COP">Colombia — Colombian Peso (COP)</option>
-                            <option value="VND">Vietnam — Vietnamese Dong (VND)</option>
-                            <option value="ILS">Israel — Israeli New Shekel (ILS)</option>
-                        </select>
-                        
-                    </div>
-                    
-                   
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&display=swap" rel="stylesheet">
+    <title>flux</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <button id="theme">Light mode</button>
+    <div id="middle-box-big">
+        <div id="heading">
+            <p>Convert money.Simply</p>
+        </div>
+        <div id="visiblebox">
+            <div id="inputsec" class="row">
+                <div>
+                    <label for="num">Amount</label>
+                    <input type="number" id="num" value="1000" min="0" placeholder="0">
                 </div>
-                
-               <div id="btn"> <button id="toggle">
-                   <b> ↑↓</b>
-                </button></div>
-                <div id="resultbox">
-                    <div id="converted"><p> converted amount</p></div>
-                    <h1 id="output"></h1>
-                    <select id="country" name="country">
+                <div class="cur"><img id="inflag" alt=""><select id="incurr" aria-label="incurr">
                         <option value="">Select a country</option>
                         <option value="INR">India — Indian Rupee (INR)</option>
                         <option value="USD">United States — US Dollar (USD)</option>
@@ -129,33 +71,81 @@
                         <option value="COP">Colombia — Colombian Peso (COP)</option>
                         <option value="VND">Vietnam — Vietnamese Dong (VND)</option>
                         <option value="ILS">Israel — Israeli New Shekel (ILS)</option>
-                    </select>
-
-                   
-                    <input type="number" id="num" placeholder="Enter number">
-
-
-                    
-                </div>
-
-
-
-
-
-
-
+                    </select></div>
             </div>
 
+            <div id="divider">
+                <button id="toggle" aria-label="Swap currencies">↓↑</button>
+            </div>
 
+            <div id="resultbox">
+                <div class="row">
+                    <span>Converted amount</span>
+                    <div class="cur"><img id="outflag" alt=""><select id="outcurr" aria-label="outcurr">
+                            <option value="">Select a country</option>
+                            <option value="INR">India — Indian Rupee (INR)</option>
+                            <option value="USD">United States — US Dollar (USD)</option>
+                            <option value="GBP">United Kingdom — Pound Sterling (GBP)</option>
+                            <option value="EUR">Germany — Euro (EUR)</option>
+                            <option value="EUR">France — Euro (EUR)</option>
+                            <option value="EUR">Italy — Euro (EUR)</option>
+                            <option value="EUR">Spain — Euro (EUR)</option>
+                            <option value="JPY">Japan — Japanese Yen (JPY)</option>
+                            <option value="CNY">China — Chinese Yuan (CNY)</option>
+                            <option value="CAD">Canada — Canadian Dollar (CAD)</option>
+                            <option value="AUD">Australia — Australian Dollar (AUD)</option>
+                            <option value="CHF">Switzerland — Swiss Franc (CHF)</option>
+                            <option value="RUB">Russia — Russian Ruble (RUB)</option>
+                            <option value="BRL">Brazil — Brazilian Real (BRL)</option>
+                            <option value="ZAR">South Africa — South African Rand (ZAR)</option>
+                            <option value="AED">United Arab Emirates — UAE Dirham (AED)</option>
+                            <option value="SAR">Saudi Arabia — Saudi Riyal (SAR)</option>
+                            <option value="SGD">Singapore — Singapore Dollar (SGD)</option>
+                            <option value="NZD">New Zealand — New Zealand Dollar (NZD)</option>
+                            <option value="KRW">South Korea — South Korean Won (KRW)</option>
+                            <option value="PKR">Pakistan — Pakistani Rupee (PKR)</option>
+                            <option value="BDT">Bangladesh — Bangladeshi Taka (BDT)</option>
+                            <option value="LKR">Sri Lanka — Sri Lankan Rupee (LKR)</option>
+                            <option value="NPR">Nepal — Nepalese Rupee (NPR)</option>
+                            <option value="THB">Thailand — Thai Baht (THB)</option>
+                            <option value="MYR">Malaysia — Malaysian Ringgit (MYR)</option>
+                            <option value="IDR">Indonesia — Indonesian Rupiah (IDR)</option>
+                            <option value="PHP">Philippines — Philippine Peso (PHP)</option>
+                            <option value="TRY">Turkey — Turkish Lira (TRY)</option>
+                            <option value="MXN">Mexico — Mexican Peso (MXN)</option>
+                            <option value="EGP">Egypt — Egyptian Pound (EGP)</option>
+                            <option value="NGN">Nigeria — Nigerian Naira (NGN)</option>
+                            <option value="KES">Kenya — Kenyan Shilling (KES)</option>
+                            <option value="QAR">Qatar — Qatari Riyal (QAR)</option>
+                            <option value="KWD">Kuwait — Kuwaiti Dinar (KWD)</option>
+                            <option value="OMR">Oman — Omani Rial (OMR)</option>
+                            <option value="BHD">Bahrain — Bahraini Dinar (BHD)</option>
+                            <option value="SEK">Sweden — Swedish Krona (SEK)</option>
+                            <option value="NOK">Norway — Norwegian Krone (NOK)</option>
+                            <option value="DKK">Denmark — Danish Krone (DKK)</option>
+                            <option value="PLN">Poland — Polish Zloty (PLN)</option>
+                            <option value="UAH">Ukraine — Ukrainian Hryvnia (UAH)</option>
+                            <option value="ARS">Argentina — Argentine Peso (ARS)</option>
+                            <option value="CLP">Chile — Chilean Peso (CLP)</option>
+                            <option value="COP">Colombia — Colombian Peso (COP)</option>
+                            <option value="VND">Vietnam — Vietnamese Dong (VND)</option>
+                            <option value="ILS">Israel — Israeli New Shekel (ILS)</option>
+                        </select></div>
+                </div>
+                <h1 id="output"></h1>
+            </div>
 
-
-
+            <div id="bottom" class="row">
+                <div>
+                    <b id="rate"></b>
+                    <small id="updated"></small>
+                </div>
+                <button id="convert">Convert</button>
+            </div>
         </div>
+    </div>
 
+    <script src="script.js"></script>
+</body>
 
-
-
-
-
-    </body>
 </html>
