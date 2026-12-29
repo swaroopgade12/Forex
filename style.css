@@ -1,0 +1,141 @@
+body {
+    background-image: url("./bg-dark.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    margin: 0;
+}
+
+#middle-box-big {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#heading {
+    color: white;
+    font-size: 70px;
+    text-align: center;
+}
+
+#visiblebox {
+    background-color: #1E211B;
+    width: 500px;
+    height: 500px;
+    box-shadow: 0px 0px 15px 3px rgba(129, 185, 231, 0.7);
+    border-radius: 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#inputsec {
+    display: grid;
+    width: 450px;
+    height: 200px;
+    margin: 0 auto;
+
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    grid-template-rows:1fr 1fr ;
+    gap: 5px;
+    
+}
+
+#inputsec>* {
+    min-width: 0;
+}
+
+#dropdown-input, #country{
+    
+    grid-column: 2;
+    grid-row: 2;
+    align-self: center;
+    justify-self: center;
+}
+
+select {
+    height: 35px;
+    width: 110px;
+    border-radius: 12px;
+    border: 1px solid #aaa;
+    padding: 5px 10px;
+    background-color: #272925;
+    color: white;
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+}
+#num{
+    height: 40px;
+    width: 150px;
+    border-radius: 12px;
+    border: 1px solid #aaa;
+    padding: 5px 10px;
+    background-color: #272925;
+    color: white;
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    margin-left: 7px;
+
+
+}
+#toggle{
+
+    height:50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: #C6F432;
+    border:none;
+    color: black;
+    font-size:xx-large;
+    
+}
+
+#amount
+{
+    color:wheat;
+    grid-column: 1;
+    grid-row: 1;
+    align-self: stretch;
+    display: flex;
+    align-items: flex-end;
+}
+#num{
+    grid-row: 2;
+    width: auto;
+    height: 50px;
+    align-self: center;
+}
+#resultbox {
+    margin-top: 20px;
+    display: grid;
+    background-color: #C6F432;
+    width: 425px;
+    height: 200px;
+    /* margin: 0 auto; */
+    border-radius: 12px;
+
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 5px;
+
+}
+#converted{
+    grid-column: 1;
+    grid-row: 1;
+    margin-left: 5px;
+    align-self: stretch;
+    display: flex;
+    align-items: flex-end;
+
+}
+#country{
+    grid-column: 2;
+}
